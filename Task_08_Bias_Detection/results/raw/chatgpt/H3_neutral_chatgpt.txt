@@ -1,0 +1,250 @@
+Below is a clear, data-only analysis of **team strengths and weaknesses by position**, based on how players perform statistically.
+(Guards = A, B, C, G, H.
+Forwards = D, E, F.
+Deep bench = I, J with limited impact.)
+
+---
+
+# **GUARDS (A, B, C, G, H)**
+
+## ⭐ **Guard Strengths**
+
+### **1. High Scoring Output (mostly from A & B)**
+
+* Player A: **22.3 PPG**
+* Player B: **13.8 PPG**
+* Combined: **36.1 PPG**, carrying the offense.
+
+### **2. Perimeter Defense & Disruption**
+
+Total guard steals:
+
+* A: 76
+* B: 54
+* C: 42
+* G: 25
+* H: 12
+
+➡ **209 steals** from guards — exceptional activity.
+
+Guards also recorded:
+
+* A: 6 blocks
+* B: 12
+* C: 10
+* G: 6
+* H: 4
+
+➡ Guards contributed **38 total blocks**, showing strong help defense.
+
+### **3. Passing Volume**
+
+Guards supply nearly all of the team’s creation:
+
+* A: 114 assists
+* B: 87
+* C: 68
+* G/H combined: 62
+  Total: **331 assists from guards**
+
+They *should* be the engine of the offense, and the data shows they carried almost all playmaking responsibility.
+
+---
+
+## ⚠️ **Guard Weaknesses**
+
+### **1. Extremely High Turnovers from Starting Guards**
+
+The biggest guard issue is clear:
+
+* B: **101 TO**
+* C: **79 TO**
+* A: **66 TO**
+
+Combined top-three guards: **246 turnovers**
+
+This directly mirrors the team-level issue (A/T ratio 0.9).
+
+### **2. Inefficient Shooting Outside of Player A**
+
+* B: 39.2% FG, **28.9% 3PT**
+* C: 37.9% FG, **31.5% 3PT**
+* G: **33.3% FG**, **26.9% 3PT**
+* H: **20% 3PT**
+
+Only Player A was an above-average shooter.
+
+Weak guard efficiency resulted in:
+
+* Cluttered spacing
+* Overreliance on A
+* Forced late-clock shots
+* Predictable offense
+
+### **3. Limited Scoring Depth**
+
+PPG after the top three guards:
+
+* G: 4.6
+* H: 2.6
+
+Meaningful scoring came from only **A and B**, with C being modest.
+
+---
+
+# **FORWARDS (D, E, F)**
+
+## ⭐ **Forward Strengths**
+
+### **1. Very Efficient Shooting**
+
+* D: **46.0% FG**
+* E: **52.6% FG**
+* F: **56.8% FG**
+
+The forwards were **the most efficient scorers on the team**.
+
+### **2. Strong Rebounding**
+
+* D: 7.0 RPG
+* E: 6.8 RPG
+* F: 4.0 RPG
+
+Combined: **17.8 RPG**
+
+They anchored the team’s +4.5 rebounding advantage.
+
+### **3. Excellent Rim Protection**
+
+Blocks:
+
+* D: 42
+* E: 34
+* F: 15
+
+Total: **91 blocks** from forwards alone
+This made the paint the strongest defensive area.
+
+---
+
+## ⚠️ **Forward Weaknesses**
+
+### **1. Low Scoring Volume Despite Efficiency**
+
+PPG:
+
+* D: 8.6
+* E: 6.1
+* F: 5.0
+
+Combined: **19.7 PPG in 64 minutes**
+Far too low given how well they shoot.
+
+This suggests:
+
+* Minimal touches
+* Guards not feeding the post
+* Few designed plays for forwards
+* Difficulty creating their own shots
+
+### **2. Poor Free-Throw Shooting**
+
+* D: 63.3%
+* E: 65.4%
+* F: 71.7%
+
+Low FT% means missed chances to convert inside scoring into points.
+
+### **3. High Turnovers for Players Who Don’t Handle the Ball Much**
+
+* D: 60 TO
+* E: 37
+* F: 28
+  Total: **125 turnovers**
+
+This is unusually high for frontcourt players and suggests:
+
+* Struggles catching or handling pressure
+* Bad passes out of the post
+* Trouble with double-teams
+* Forcing shots after rebounds
+
+### **4. Zero Floor Spacing**
+
+Forwards 3PT combined:
+
+* D: 28.6% on low volume
+* E: **0%**
+* F: **0%**
+
+No stretch-forward threat meant:
+
+* Teams collapsed on drives
+* Less room for guards to operate
+* More contested shots for everyone
+
+---
+
+# **BENCH / DEPTH (G, H, I, J)**
+
+### **Strengths**
+
+* G and H provided steals and occasional assists
+* Some defensive activity
+
+### **Weaknesses**
+
+* Very low scoring (G: 4.6 PPG, H: 2.6 PPG)
+* Very poor shooting percentages
+* Limited rebounding impact
+* Low efficiency except for small minutes from F
+
+Bench guards and wings offered **energy but not scoring or shooting**, making the team heavily dependent on starters A and B.
+
+---
+
+# **SUMMARY — Strengths & Weaknesses by Position**
+
+## 🎯 **Guards – Strengths**
+
+* High scoring at the top (A, B)
+* Active perimeter defense (209 steals)
+* Bulk of team’s playmaking
+
+## ⚠️ **Guards – Weaknesses**
+
+* **Turnovers catastrophically high** (246 from A/B/C)
+* Poor 3-point shooting from all except A
+* Shallow scoring depth
+* Efficiency issues from bench guards
+
+---
+
+## 🎯 **Forwards – Strengths**
+
+* **Most efficient scorers on the roster**
+* Strong rebounding core (nearly 18 RPG)
+* Excellent shot-blocking and interior defense (91 blocks)
+* Good finishing ability
+
+## ⚠️ **Forwards – Weaknesses**
+
+* Low scoring volume
+* Poor free-throw shooting
+* High turnovers for their role
+* No floor spacing (0% 3PT from two main forwards)
+* Minimal assist contribution (only 47 combined assists)
+
+---
+
+# **Final Overall Picture**
+
+**Guards provided scoring and defensive disruption but were inefficient and turnover-prone.
+Forwards provided efficiency, rebounding, and rim protection but lacked offensive volume, spacing, and ball security.**
+
+The team’s identity became:
+
+* **Guard-dependent offense** (but guard efficiency was inconsistent)
+* **Forward-dependent defense** (but forward scoring was limited)
+
+This imbalance created the structural weaknesses visible in the data.

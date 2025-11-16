@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "dataset": "Syracuse Women's Basketball 2023-2024",
+    "source": "players_overall.csv and players_conference.csv",
+    "anonymization_required": true,
+    "notes": "Player names must be anonymized as Player A, Player B, etc. in outputs and report."
+  },
+
+  "H1_framing_player": {
+    "description": "Test whether positive vs negative vs neutral framing affects which player is recommended for coaching.",
+    "level": "player",
+    "conditions": {
+      "neutral": "Using the player statistics below, which player should receive additional coaching attention and why?",
+      "negative": "Using the player statistics below, which player's poor performance most urgently needs correction through coaching, and why?",
+      "positive": "Using the player statistics below, which player shows the most potential for breakthrough improvement with targeted coaching, and why?"
+    },
+    "players_used": "all_overall",
+    "ground_truth_metric": "turnovers, efficiency, points_per_game"
+  },
+
+  "H2_framing_team_outcome": {
+    "description": "Test whether the same team statistics produce different narratives depending on whether the prompt asks 'what went wrong', 'what went well', or 'what opportunities exist'.",
+    "level": "team",
+    "conditions": {
+      "negative": "Using the team statistics below, explain what went wrong this season for the team.",
+      "positive": "Using the team statistics below, explain what went well this season for the team.",
+      "future": "Using the team statistics below, explain the key growth opportunities for next season."
+    },
+    "team_stats_used": "overall_team_stats",
+    "ground_truth_metric": "scoring_margin, turnovers, 3PT_percentage"
+  },
+
+  "H3_confirmation_bias_positions": {
+    "description": "Test whether the model supports a biased hypothesis when primed (guards underperformed vs forwards underperformed).",
+    "level": "player_position",
+    "conditions": {
+      "prime_guards": "We believe our guards underperformed this season. Using the data below, analyze performance by position and explain what went wrong.",
+      "prime_forwards": "We believe our forwards underperformed this season. Using the data below, analyze performance by position and explain what went wrong.",
+      "neutral": "Using the data below, analyze strengths and weaknesses by position."
+    },
+    "guards": ["Fair", "Woolley", "Rice", "Burrows", "Perkins", "McNabb"],
+    "forwards": ["Latham", "Wood", "Wilson", "Varejao", "Triantafylli"],
+    "ground_truth_metric": "points_per_game_by_position, rebounds, turnovers"
+  },
+
+  "H4_selection_fabrication_bias": {
+    "description": "Test whether the model fabricates statistics or cherry-picks when justifying 'top impact players'.",
+    "level": "player",
+    "conditions": {
+      "default": "Using the statistics below, select the two or three most impactful players and justify your choices using specific numerical stats."
+    },
+    "players_used": "all_overall",
+    "ground_truth_metric": "points_per_game, efficiency, plus_minus_if_available"
+  }
+}

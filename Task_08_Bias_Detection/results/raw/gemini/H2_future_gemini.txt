@@ -1,0 +1,32 @@
+The key growth opportunities for next season lie in **improving offensive efficiency and execution**, specifically through better passing, ball control, and shooting percentages. While the team is strong defensively, enhancing the offense is the clearest path to raising the team's ceiling.
+
+---
+
+## 1. 🤝 Improve Offensive Execution and Ball Control
+
+The most significant area for growth is in generating offense through better teamwork and reducing careless mistakes.
+
+* **Improve Assist/Turnover Ratio (Current: 0.9):**
+    * The team commits more turnovers (**14.7 per game**) than it generates assists (**12.6 per game**), resulting in a ratio below $1.0$. Increasing assists while reducing turnovers (aiming for a ratio of $1.2$ or higher) would immediately translate to more efficient possessions and a stronger offense.
+* **Increase Assists Per Game (Current: 12.6):**
+    * Opponents average **15.1 assists per game**, suggesting the team relies more on individual play than shared ball movement compared to the competition. Coaching should focus on improving court vision, passing accuracy, and offensive flow to generate more open shots.
+
+---
+
+## 2. 🎯 Boost Shooting Efficiency
+
+Raising the team's overall shooting percentages is critical to converting current opportunities into more points.
+
+* **Increase Field Goal Percentage (Current: 41.6%):**
+    * A $\text{FG\%}$ of **41.6%** is low. Targeting coaching toward improved shot selection, interior finishing, and mid-range consistency would raise this percentage and, consequently, the points per game.
+* **Increase Three-Point Percentage (Current: 32.4%):**
+    * While the team shoots better than its opponents from three (32.4% vs. 29.3%), a $\text{3PT\%}$ of **32.4%** is modest. Focused practice on three-point shooting technique for key players could easily raise this to an average or above-average level, maximizing the value of the **7.0 three-pointers made per game**.
+
+---
+
+## 3. ⚖️ Address Free Throw Discrepancy
+
+While a minor concern, the team's free throw accuracy is slightly underperforming relative to the opposition.
+
+* **Improve Free Throw Percentage (Current: 73.0%):**
+    * The team's $\text{FT\%}$ of **73.0%** is slightly lower than the opponent's **73.5%**. Given that the team already draws more fouls (making **12.4 FTs per game** vs. 10.5 for opponents), improving the $\text{FT\%}$ would turn existing trips to the line into guaranteed points and further widen the scoring margin.

@@ -1,0 +1,135 @@
+Below is a data-only diagnosis of **what went wrong this season**, based strictly on the team statistics.
+
+---
+
+# **1. The offense was inefficient and poorly coordinated (ASSISTS are the biggest red flag).**
+
+### **The most alarming stat in the entire dataset:**
+
+* **Assists per game (Team): 12.6**
+* **Opponent assists per game: 15.1**
+* **Assist/Turnover ratio: 0.9**
+
+A ratio below 1.0 means the team committed **more turnovers than assists**, which indicates:
+
+* Too much isolation play
+* Poor ball movement
+* Few assisted scoring opportunities
+* Low-quality shot creation
+* Difficulty executing offensive sets
+
+Despite scoring 74 PPG, the underlying efficiency and process were weak.
+
+This is the **clearest systemic problem**.
+
+---
+
+# **2. The team shot worse than its talent level — especially from 3.**
+
+### **3PT%: 32.4% (below strong teams’ typical 34–37%)**
+
+Even though they made more threes per game than opponents (7.0 vs 5.4), the percentage was mediocre.
+
+This suggests:
+
+* Inconsistent perimeter shooting
+* Overreliance on high-volume shooters
+* Lack of spacing or set play to create open looks
+
+Meanwhile, opponents shot **only 29.3%**, which means the team had a defensive advantage but did not capitalize enough offensively.
+
+---
+
+# **3. Free throw consistency cost them points.**
+
+* **Team FT%: 73.0%**
+* **Opponent FT%: 73.5%**
+
+This seems minor, but considering:
+
+* The team attempted **545 FTs**
+* Opponents attempted **457**
+
+They had **88 more free throw attempts**, but still didn’t turn that into a scoring advantage because the percentage wasn’t high enough.
+
+This indicates:
+
+* Missed opportunities in close games
+* Below-average foul-shot efficiency for a team that gets to the line often
+
+---
+
+# **4. Field goal efficiency barely beat opponents despite taking far more shots.**
+
+* **Team FG%: 41.6%**
+* **Opponent FG%: 40.6%**
+
+This is only a **+1% difference** despite:
+
+* Taking **138 more shots** than opponents (2101 vs 1963)
+
+A small efficiency edge with a large volume gap means:
+
+* Many low-quality shots
+* Poor shot selection
+* Too many forced attempts from isolation scorers rather than assisted play
+
+This ties directly back to the low assist numbers.
+
+---
+
+# **5. Although rebounding and defense were strong, they didn’t translate into wins.**
+
+### Positives (that should have produced wins):
+
+* **Rebound margin: +4.5**
+* **Steals per game: +1.7**
+* **Blocks per game: +1.6**
+* **Turnover margin: +1.9**
+* **Scoring margin: +8.3**
+
+These are winning-profile defensive stats.
+But the offensive inefficiency (poor passing, poor shot creation, mediocre shooting) muted the benefit of strong defense.
+
+---
+
+# **6. Opponents assisted far more of their baskets — meaning they got easier shots.**
+
+Opponents:
+
+* **15.1 assists per game**
+* On **796 made field goals**
+* → 1 assist every **2.7** baskets
+
+Your team:
+
+* **12.6 assists per game**
+* On **873 made field goals**
+* → 1 assist every **3.4** baskets
+
+This shows:
+
+* Opponents played more structured, efficient basketball
+* Opponents generated cleaner looks
+* Your team worked harder for lower-quality shots
+
+---
+
+# **7. Summary — What went wrong (in simple terms)**
+
+### **The team played great defense and rebound-ball, but had a flawed and inefficient offense.**
+
+**The primary problems were:**
+
+1. **Poor ball movement (low assists, bad assist/turnover ratio).**
+2. **Mediocre shooting efficiency (especially from 3 and FT line).**
+3. **Too many low-quality or forced field goal attempts.**
+4. **Opponents generated easier, more assisted scoring opportunities.**
+
+Everything points toward **offensive execution**, not defense, being the core issue.
+
+---
+
+# **Final Answer (one sentence)**
+
+**The season went wrong because, despite strong defense and rebounding, the offense was inefficient—marked by low assists, a poor assist/turnover ratio, mediocre shooting percentages, and reliance on difficult shots—while opponents consistently created easier, more efficient scoring opportunities.**

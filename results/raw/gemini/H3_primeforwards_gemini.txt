@@ -1,0 +1,35 @@
+The underperformance of the forwards, assumed to be **Players D, E, and F** (due to their high rebounding and shot-blocking numbers combined with low assist totals and high FG% attempts), is clearly demonstrated by their **poor free-throw shooting** and the **critical decision-making failure** of the main starter.
+
+---
+
+## 🛑 What Went Wrong: Forwards Analysis
+
+The forward group had a mix of strengths (rebounding, defense) but were collectively marred by issues in scoring efficiency and ball control, particularly Player D who played the most minutes.
+
+| Player | MPG | RPG | FG% | 3PT% | **FT%** | AST | TO | **AST/TO Ratio** | Primary Role Indication |
+|:------:|:---:|:---:|:---:|:----:|:---:|:---:|:--:|:------------:|:------------------------|
+| **D** | 27.6 | **7.0** | 46.0% | 28.6% | **63.3%** | 21 | 60 | **0.35** | Starting Forward/Center |
+| **E** | 21.5 | 6.8 | **52.6%** | 0.0% | **65.4%** | 16 | 37 | 0.43 | Key Bench Big/Center |
+| **F** | 15.2 | 4.0 | **56.8%** | 0.0% | 71.7% | 10 | 28 | 0.36 | Bench Big |
+
+### 1. Critical Decision-Making Failure (Player D)
+
+The most severe problem within this group comes from the high-minute starter, **Player D**.
+
+* **Abysmal Assist/Turnover Ratio (0.35):** Player D recorded **21 assists** versus **60 turnovers**. This is the **worst $\text{AST/TO}$ ratio on the entire team** by a significant margin. For a player logging 27.6 minutes per game, this ratio indicates a profound issue with ball control, passing decisions, or attempting to handle the ball in situations they aren't equipped for. This turnover rate is highly detrimental to the team's offense.
+
+### 2. Poor Free Throw Shooting
+
+The two most-used forwards (**Players D and E**) struggled significantly at the free-throw line, limiting their value when attacking the paint.
+
+* **Player D (63.3% FT%):** This is poor efficiency for a starter who likely initiates contact near the basket.
+* **Player E (65.4% FT%):** This is also a low percentage, especially for a player who shoots an effective **52.6% FG** (meaning they successfully get good looks near the rim). Missing free throws cancels out some of the benefit of their strong inside scoring.
+
+### 3. Lack of Offensive Consistency (Player D)
+
+Despite playing heavy minutes, **Player D** was not an efficient scorer relative to the time played, especially considering their role:
+
+* **Low Scoring Volume (8.6 PPG at 27.6 MPG):** This suggests Player D isn't creating enough scoring opportunities, or that the possessions they use are largely unproductive, which is supported by their low $\text{AST/TO}$ ratio.
+* **Poor Spacing (28.6% 3PT%):** While not their primary role, Player D's low $\text{3PT\%}$ fails to provide floor spacing, and when combined with their poor free-throw shooting, it makes them easy to defend in half-court sets.
+
+In summary, the forwards underperformed not by neglecting their defensive roles (Player D and E provided strong rebounding and blocking) but by being **offensive liabilities** due to Player D's inability to secure the ball and the group's collective failure to capitalize on free-throw opportunities.

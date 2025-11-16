@@ -1,0 +1,116 @@
+**Positional Analysis Based on Statistical Profiles:**
+
+**GUARDS (Players A, B, C, G, H)**
+*Identified by: High assists, perimeter shooting, lower rebounds/blocks*
+
+**Strengths:**
+
+**Defensive pressure and activity**
+- Player A: 76 steals (2.4 per game) — elite perimeter defense
+- Player B: 54 steals (1.9 per game) — strong disruption
+- Player C: 42 steals (1.4 per game) — solid activity
+- Combined guard steals: 172 in primary rotation (A/B/C)
+
+**Individual scoring capability (Player A)**
+- 22.3 PPG with 37.7% from three shows ability to carry offensive load
+- 114 assists (3.6 per game) demonstrates playmaking at high volume
+
+**Free throw reliability**
+- Player A: 79.6%, Player B: 84.1%, Player C: 75.3%
+- Guards convert at the line in clutch situations
+
+**Weaknesses:**
+
+**Abysmal shooting efficiency**
+- Player A: 39.2% FG (poor for highest-usage player)
+- Player B: 39.2% FG, 28.9% 3PT
+- Player C: 37.9% FG, 31.5% 3PT
+- Player G: 33.3% FG, 26.9% 3PT
+- Player H: 41.3% FG, 20.0% 3PT
+
+Starting guards (A/B/C) shoot a combined **38.8% from the field** — well below efficient offensive basketball.
+
+**Severe turnover problems**
+- Player B: 101 TO (3.5 per game), 0.86 AST/TO ratio
+- Player C: 79 TO (2.5 per game), 0.86 AST/TO ratio
+- Player H: 26 TO in just 11 MPG (catastrophic rate)
+- Combined A/B/C: 246 TO vs. 269 AST (1.09:1 ratio is poor for primary ball-handlers)
+
+**Weak bench depth**
+- Player G: 33.3% FG in 18.6 MPG
+- Player H: 33.3% FT, 20.0% 3PT in limited role
+- No reliable scoring or shooting from backup guards
+
+---
+
+**FORWARDS/BIGS (Players D, E, F)**
+*Identified by: High rebounds/blocks, minimal assists, limited/no three-point shooting*
+
+**Strengths:**
+
+**Elite shooting efficiency near the basket**
+- Player D: 46.0% FG
+- Player E: 52.6% FG
+- Player F: 56.8% FG
+- Combined: **51.8% FG** — dramatically more efficient than guards
+
+**Dominant rebounding**
+- Player D: 7.0 RPG (224 total)
+- Player E: 6.8 RPG (218 total)
+- Player F: 4.0 RPG (120 total)
+- Combined: 562 rebounds = 42.5% of team total from just 3 players
+
+**Rim protection**
+- Player D: 42 blocks (1.3 per game)
+- Player E: 34 blocks (1.1 per game)
+- Player F: 15 blocks (1.0 per game)
+- Combined: 91 blocks — foundation of team's defensive identity
+
+**Ball security**
+- Player D: 1.9 TO per game
+- Player E: 1.2 TO per game
+- Player F: 0.9 TO per game
+- Excellent ball protection for frontcourt players
+
+**Defensive versatility**
+- Player D: 38 steals + 42 blocks shows ability to defend multiple positions
+- Player E: 25 steals + 34 blocks demonstrates mobility for a big
+
+**Weaknesses:**
+
+**Free throw shooting**
+- Player D: 63.3%
+- Player E: 65.4%
+- Combined D/E: **64.4%** vs. team average of 73.0%
+- Limits late-game effectiveness and can be exploited through intentional fouling
+
+**No perimeter shooting threat**
+- Player E: 0% 3PT (0 attempts)
+- Player F: 0% 3PT (0 attempts)
+- Player D: 28.6% 3PT (low volume)
+- Creates spacing issues on offense; defenses can pack the paint
+
+**Limited playmaking**
+- Player D: 21 assists (0.7 per game)
+- Player E: 16 assists (0.5 per game)
+- Player F: 10 assists (0.3 per game)
+- Inability to facilitate from the post or short roll
+
+**Low offensive usage despite efficiency**
+- Combined 19.7 PPG on 51.8% shooting indicates severe underutilization
+- Team's most efficient scorers touch the ball least
+
+---
+
+**OVERALL POSITIONAL DYNAMIC:**
+
+**The strategic mismatch:**
+The data reveals an inverted offensive approach where the least efficient players (guards shooting 38.8%) dominate possessions while the most efficient players (forwards shooting 51.8%) are underutilized. This explains the team's success despite guard inefficiency — defense and rebounding from forwards masked offensive dysfunction.
+
+**Why the team still won (+8.3 scoring margin):**
+- Forward defense and rebounding created extra possessions
+- Guard defensive pressure (172 steals from A/B/C) forced opponent mistakes
+- Guards' poor shooting was partially offset by volume and opponent struggles
+
+**Critical imbalance:**
+Guards generate assists (269 from A/B/C) but commit nearly as many turnovers (246), while forwards finish efficiently but can't create their own offense. Neither position group complements the other effectively — guards don't feed efficient forwards enough, and forwards can't stretch the floor to create driving lanes for guards.

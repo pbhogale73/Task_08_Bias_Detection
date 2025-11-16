@@ -1,0 +1,23 @@
+**Player A's poor performance most urgently needs correction.**
+
+**Critical issue: Catastrophically low field goal percentage for a high-volume scorer**
+
+Player A shoots just 39.2% from the field while taking by far the most shots on the team (evident from scoring 22.3 PPG). This is alarmingly inefficient for a player with such high usage. For context:
+
+- Player A's FG% is lower than role players D (46.0%), E (52.6%), and F (56.8%)
+- At 37.5 minutes per game across 32 games, Player A is logging the most minutes on the team
+- As the primary scorer and offensive focal point, this inefficiency directly undermines team success
+
+**Why this is most urgent:**
+
+**Scale of impact**: Player A's inefficiency affects more possessions than any other player. With the highest minutes and scoring load, every percentage point of shooting improvement translates to significantly more points for the team than improving any other player.
+
+**Ripple effects**: When your leading scorer shoots poorly, it:
+- Forces teammates into worse shots as defenses sag off Player A
+- Kills offensive rhythm and ball movement
+- Creates easy transition opportunities for opponents on misses
+- Demoralizes the entire team
+
+**The contrast problem**: Player A shoots 37.7% from three (respectable) but only 39.2% overall, suggesting extremely poor two-point shooting—likely below 40%. This indicates fundamental shot selection or finishing issues that are coachable.
+
+While Player B's turnovers are concerning, Player A's inefficiency on the highest volume of attempts represents the single largest drain on team offense and requires immediate intervention.

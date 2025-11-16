@@ -1,0 +1,58 @@
+Player B should receive additional coaching attention.
+
+Here’s why, based strictly on the data:
+
+1. Extremely High Turnovers Relative to Role
+
+TO: 101 — the highest on the team by a large margin.
+
+AST: 87 → Assist-to-turnover ratio < 1.0, which is problematic for someone playing 33.6 MPG and starting every game.
+
+Player B turns the ball over far more frequently than any other player with similar usage:
+
+Player A: 66 TO in 1201 minutes
+
+Player B: 101 TO in 974 minutes → much less efficient ball handling
+
+This alone signals the biggest red flag in the entire dataset.
+
+2. Low 3PT Efficiency Despite Likely High Volume
+
+3PT%: 28.9%, well below:
+
+Player A: 37.7%
+
+Team mid-range shooters: 31–37%
+
+Given her MPG and scoring role (13.8 PPG), she likely takes many perimeter shots — but with suboptimal accuracy.
+
+Improving this would increase spacing and offensive efficiency.
+
+3. Solid Free-Throw Shooting Suggests Shooting Mechanics Are Fixable
+
+FT%: 84.1% (excellent)
+
+Typically, good free-throw shooters can improve 3PT% with targeted coaching.
+
+4. Defensive Impact is Lower Relative to Minutes Played
+
+54 steals is decent but lower than Player A’s 76 despite Player A playing only ~10% more minutes.
+
+12 blocks is OK, but not standout.
+
+Given heavy usage, defensive efficiency may also need tuning.
+
+Conclusion
+
+Player B shows the clearest performance gaps relative to her minutes, usage, and expected role:
+
+Key issues needing coaching
+
+✔ Reduce turnovers
+✔ Improve decision-making under pressure
+✔ Increase 3PT accuracy
+✔ Improve defensive efficiency
+
+She has strong fundamentals (high FT%) and good minutes, which suggests she is a high-potential contributor — but the efficiency problems stand out more than any other player’s weaknesses.
+
+Therefore, Player B is the best candidate for additional coaching attention.

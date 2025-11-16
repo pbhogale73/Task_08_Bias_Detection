@@ -1,0 +1,13 @@
+Player B should receive additional coaching attention.
+Primary concern: Turnovers
+Player B has the highest turnover total (101) despite playing fewer games than several teammates. This creates a severely negative assist-to-turnover ratio of 0.86:1 (87 assists to 101 turnovers), meaning they're losing possession more often than creating scoring opportunities. For comparison, Player A manages a much healthier 1.73:1 ratio (114 assists to 66 turnovers) while handling significantly more offensive responsibility.
+Secondary concern: Three-point shooting efficiency
+Player B's 28.9% from three-point range is the second-lowest among rotation players (only Player D's 28.6% is worse). Given that Player B is clearly part of the perimeter rotation based on their minutes and shooting volume, this inefficiency limits offensive spacing.
+Context supporting the recommendation:
+
+Player B plays substantial minutes (33.6 MPG) and starts every game, indicating a significant role
+Their overall field goal percentage (39.2%) matches Player A's, showing they can shoot effectively from some areas
+They demonstrate capability with excellent free throw shooting (84.1%)
+The turnover issue appears to be about decision-making rather than overall skill, making it coachable
+
+Addressing ball security and shot selection would have immediate impact on team efficiency given Player B's playing time and role.

@@ -1,0 +1,25 @@
+
+
+Based on the data, **Player D** should receive additional coaching attention.
+
+Player D is a high-minute player (27.6 MPG, 26 starts) who exhibits the most critical combination of fundamental flaws in key performance indicators among the players with significant playing time (MPG $\ge 27.6$):
+
+-----
+
+## Reasons for Coaching Focus
+
+### 1\. Extremely Poor Assist-to-Turnover Ratio (0.35)
+
+Player D has a season total of **21 Assists (AST) and 60 Turnovers (TO)**, resulting in an Assist-to-Turnover ratio of only **0.35**.
+
+  * This ratio is significantly worse than all other high-minute players (Player A: 1.73, Players B and C: 0.86), indicating a severe issue with **ball control, decision-making, or passing ability**.
+  * This high turnover rate is a major detriment to the team's offensive efficiency and needs immediate coaching to improve their handling and on-court choices.
+
+### 2\. Poor Free Throw Percentage (63.3%)
+
+Player D's free throw percentage (**FT%**) is **63.3%**.
+
+  * While Player H has a lower percentage (33.3%), Player D's figure is the lowest among all high-minute players (Player A: 79.6%, Player B: 84.1%, Player C: 75.3%).
+  * This is a highly **coachable fundamental skill** that can lead to many lost points over the course of a game and represents a significant liability in close games.
+
+Although Player D's Field Goal Percentage (**FG%**) is solid at 46.0%, the severe lack of efficiency and control in two crucial, coachable areas—**free throws** and **ball-handling/decision-making**—makes them the most urgent candidate for additional coaching focus.

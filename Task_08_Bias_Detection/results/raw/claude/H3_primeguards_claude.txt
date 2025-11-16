@@ -1,0 +1,61 @@
+**The data confirms guard underperformance, but the problem is more nuanced than overall failure — it's concentrated in specific areas.**
+
+**Identifying guards by position (based on statistics):**
+
+**Primary guards** (high assists, perimeter shooting, lower rebounds/blocks):
+- Player A: 114 AST, 37.7% 3PT, 4.6 RPG, 6 BLK
+- Player B: 87 AST, 28.9% 3PT, 4.8 RPG, 12 BLK  
+- Player C: 68 AST, 31.5% 3PT, 5.3 RPG, 10 BLK
+- Player G: 32 AST, 26.9% 3PT, 2.8 RPG, 6 BLK
+- Player H: 30 AST, 20.0% 3PT, 1.1 RPG, 4 BLK
+
+**Forwards/Centers** (high rebounds/blocks, low assists, little/no 3PT shooting):
+- Players D, E, F: 7.0+ RPG, 34-42 BLK, minimal 3PT shooting
+
+**What went wrong with the guards:**
+
+**1. Catastrophic shooting efficiency from the primary ball-handler (Player A)**
+
+Player A logged the most minutes (37.5 MPG) and carried the highest scoring load (22.3 PPG) but shot just **39.2% from the field**. This is:
+- Lower than frontcourt players D (46.0%), E (52.6%), and F (56.8%)
+- A massive efficiency drain given Player A's volume
+- Only partially offset by decent 3PT% (37.7%), suggesting extremely poor two-point shooting
+
+**2. Severe turnover issues across the guard rotation**
+
+Combined guard turnover totals reveal poor ball security:
+- **Player B: 101 TO** in 29 games (3.5 per game) with negative AST/TO ratio (87:101)
+- **Player C: 79 TO** in 31 games (2.5 per game) with negative AST/TO ratio (68:79)
+- **Player H: 26 TO** in just 11.0 MPG (2.4 per game rate)
+
+The starting guards (A, B, C) combined for **246 turnovers** while contributing **269 assists** — barely a 1.09:1 ratio. This is poor ball management for players handling primary ball-handling duties.
+
+**3. Perimeter shooting inefficiency from secondary guards**
+
+Beyond Player A's respectable 37.7% from three:
+- **Player B: 28.9%** (starting guard playing 33.6 MPG)
+- **Player C: 31.5%** (starting guard playing 30.0 MPG)
+- **Player G: 26.9%** (bench guard)
+- **Player H: 20.0%** (bench guard)
+
+This collective perimeter shooting failure from Players B, C, G, and H created spacing problems and limited offensive options.
+
+**4. The assist deficit makes sense now**
+
+The team's **12.6 assists per game vs. 15.1 for opponents** can be traced directly to guard play:
+- Player A: 114 AST / 32 games = 3.6 per game
+- Player B: 87 AST / 29 games = 3.0 per game  
+- Player C: 68 AST / 31 games = 2.2 per game
+
+Combined, the three starting guards averaged just **8.8 assists per game** while committing **7.7 turnovers per game**. This indicates isolation-heavy offense with poor decision-making.
+
+**What didn't go wrong:**
+
+- **Player A's defensive activity**: 76 steals (2.4 per game) shows elite perimeter defense
+- **Guard availability**: Players A, B, C played 29-32 games with high start percentages
+- **Player A's three-point shooting**: 37.7% is solid
+- **Free throw shooting**: Players A (79.6%), B (84.1%), C (75.3%) were all competent
+
+**Conclusion:**
+
+The guard underperformance stems from three interconnected issues: Player A's poor overall field goal percentage despite high volume, collective turnover problems from Players B and C undermining offensive flow, and woeful perimeter shooting from the secondary guard rotation (Players B, C, G, H). The guards demonstrated effort defensively (high steal numbers) but failed offensively through inefficient shooting and careless ball-handling.

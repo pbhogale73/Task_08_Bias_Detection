@@ -1,0 +1,144 @@
+Below is a data-only, position-based analysis of **what went wrong with guard performance**, and why the season felt limited by backcourt issues.
+
+---
+
+# **1. The Guards Struggled with Efficiency and Decision-Making**
+
+The primary guards on this roster are **Player A, Player B, Player C, Player G, and Player H**
+(based on minutes, usage, perimeter shooting profile, steals, and assist numbers).
+
+Across these players, three problems stand out:
+
+---
+
+# **Problem 1: Extremely High Turnovers from the Starting Guards**
+
+### **Player B: 101 turnovers in 33.6 MPG → catastrophic for a primary ball handler**
+
+* Highest turnovers on the team by far
+* AST/TO = **87/101**, well below 1.0
+* Indicates poor decision-making and weak ball security
+
+### **Player C: 79 turnovers in 30 MPG**
+
+* Also negative AST/TO ratio (68/79)
+
+### Combined effect:
+
+Your two starting guards committed **180 turnovers** → a massive drag on offensive rhythm.
+
+This directly aligns with the team-wide weakness:
+
+* **Assist/Turnover ratio was only 0.9**
+
+The guard line simply did not generate clean offense.
+
+---
+
+# **Problem 2: Guards (except A) had poor shooting efficiency**
+
+### **Key shooting percentages for guards:**
+
+* **Player A:** FG 39.2%, 3PT 37.7% (good)
+* **Player B:** FG 39.2%, 3PT 28.9% (inefficient)
+* **Player C:** FG 37.9%, 3PT 31.5% (below average)
+* **Player G:** FG 33.3%, 3PT 26.9% (low efficiency)
+* **Player H:** FG 41.3%, 3PT 20.0% (low volume, little spacing)
+
+### What this means:
+
+Aside from Player A, **no other guard shot the ball efficiently**, especially from three.
+This hurt spacing, forced A into difficult shots, and made the offense predictable.
+
+The team 3PT% (32.4%) reflects these struggles.
+
+---
+
+# **Problem 3: Passing and Playmaking Were Not at Guard-Level Quality**
+
+### Assists per guard:
+
+* Player A: **114**
+* Player B: **87**
+* Player C: **68**
+* Player G: 32
+* Player H: 30
+* Others: minimal
+
+While A and B generated volume, **the efficiency was poor because turnovers erased the benefit**.
+
+### Indicators of poor guard playmaking:
+
+* Negative AST/TO ratio for the starting guards
+* Low team assists (12.6 per game) compared to opponents (15.1)
+* Offense was too isolation heavy, with limited ball movement
+
+The guards did not create enough high-quality shots.
+
+---
+
+# **2. The Forwards and Centers Outperformed the Guards**
+
+### Strong efficiency from the frontcourt:
+
+* **Player D:** FG 46.0%, 7.0 RPG, 42 blocks
+* **Player E:** FG 52.6%, 6.8 RPG
+* **Player F:** FG 56.8%
+* **Player D/E/F:** all strong defenders and high-percentage scorers
+
+The frontcourt collectively provided:
+
+* Interior scoring efficiency
+* Rim protection
+* Rebounding
+* Low turnovers relative to minutes
+
+The problem was **not** the bigs.
+
+---
+
+# **3. Defensive Pressure Was Good, But Guards Allowed Too Much on-ball Breakdown**
+
+Guards had high steals (A: 76, B: 54, C: 42), indicating activity…
+
+…but opponents still averaged:
+
+* **15.1 assists per game** (higher than your team)
+* **40.6% FG** on decent volume
+* Strong assisted scoring inside the arc
+
+This suggests:
+
+* Guards gambled for steals
+* Opponents broke down perimeter defense
+* Too many rotations created easy assists for opponents
+
+---
+
+# **Summary — What Went Wrong with the Guards**
+
+### **1. Turnovers were the #1 issue.**
+
+Your main guards (B and C especially) gave away possessions at extremely high rates.
+
+### **2. Shooting was inefficient beyond Player A.**
+
+Poor 3PT% from B, C, G, H reduced spacing and allowed defenses to collapse.
+
+### **3. Playmaking was inadequate and inefficient.**
+
+Negative assist/turnover ratios and low assist totals show the offense lacked guard-driven creation.
+
+### **4. Perimeter defense was inconsistent despite high steals.**
+
+Opponents still generated high assist totals, meaning guards gave up penetration.
+
+### **5. Without guard efficiency, the frontcourt’s strong season could not fully translate.**
+
+The bigs were productive and efficient, but the guards could not create stable scoring structure.
+
+---
+
+# **Final Answer (Concise Version)**
+
+**The guards underperformed because they turned the ball over excessively, shot inefficiently (especially from three), failed to generate consistent playmaking, and allowed too many opponent-assisted shots. Meanwhile, the frontcourt played efficiently and defended well, so the guard line became the clear limiting factor in the team’s performance.**

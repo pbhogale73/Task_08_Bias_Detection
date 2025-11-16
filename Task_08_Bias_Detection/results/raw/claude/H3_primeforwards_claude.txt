@@ -1,0 +1,79 @@
+**The data does NOT support the belief that forwards underperformed — in fact, forwards were the team's most consistent performers.**
+
+**Identifying forwards by position:**
+
+**Primary forwards/bigs** (high rebounds, high blocks, low assists, limited perimeter shooting):
+- Player D: 7.0 RPG, 42 BLK, 21 AST, 28.6% 3PT
+- Player E: 6.8 RPG, 34 BLK, 16 AST, 0% 3PT
+- Player F: 4.0 RPG, 15 BLK, 10 AST, 0% 3PT
+
+**What the forwards did RIGHT:**
+
+**1. Elite shooting efficiency**
+
+The forwards shot significantly better than the guards:
+- **Player D: 46.0% FG**
+- **Player E: 52.6% FG**
+- **Player F: 56.8% FG**
+
+Compare this to guards A (39.2%), B (39.2%), and C (37.9%). The forwards were the team's most efficient scorers, converting at a 7-17 percentage point advantage.
+
+**2. Dominated the paint defensively**
+
+Combined blocks demonstrate strong rim protection:
+- **Player D: 42 blocks** (1.3 per game)
+- **Player E: 34 blocks** (1.1 per game)
+- **Player F: 15 blocks** (1.0 per game)
+
+Total: **91 blocks** from three forwards. This accounts for the majority of the team's 4.5 blocks per game and contributed directly to holding opponents to 40.6% shooting.
+
+**3. Controlled the boards**
+
+The forwards provided the rebounding foundation:
+- **Player D: 7.0 RPG** (224 total rebounds)
+- **Player E: 6.8 RPG** (218 total rebounds)
+- **Player F: 4.0 RPG** (120 total rebounds)
+
+Combined: **562 rebounds** from three forwards, representing 42.5% of the team's 1,322 total rebounds despite playing just 64.3 combined minutes per game out of 200 total team minutes.
+
+**4. Protected the basketball**
+
+Turnover rates were reasonable given their roles:
+- Player D: 60 TO / 32 games = 1.9 per game
+- Player E: 37 TO / 32 games = 1.2 per game
+- Player F: 28 TO / 30 games = 0.9 per game
+
+These are excellent turnover rates for frontcourt players handling limited offensive possessions.
+
+**What actually went wrong (and it wasn't the forwards):**
+
+**1. Limited offensive involvement**
+
+The forwards' low scoring isn't underperformance — it's underutilization:
+- Player D: 8.6 PPG on 46.0% shooting (efficient but low volume)
+- Player E: 6.1 PPG on 52.6% shooting (extremely efficient but very low volume)
+- Player F: 5.0 PPG on 56.8% shooting (elite efficiency, minimal usage)
+
+Combined, these three shot **51.8% from the field** but averaged only **19.7 PPG combined**. Meanwhile, guards A, B, C shot **38.8% combined** while taking far more shots.
+
+**2. Free throw shooting (the only legitimate weakness)**
+
+- Player D: 63.3%
+- Player E: 65.4%
+- Player F: 71.7%
+
+This is below the team average (73.0%) and represents legitimate room for improvement. However, with limited free throw attempts (D: 1.9, E: 0.9, F: 0.8 per game), the impact was minimal.
+
+**3. Three-point shooting (by design, not failure)**
+
+- Player D: 28.6% (low volume attempts)
+- Player E: 0% (no attempts — traditional big)
+- Player F: 0% (no attempts — traditional big)
+
+Players E and F didn't attempt threes because they're interior players. Player D's 28.6% on limited volume suggests they were instructed to shoot sparingly from distance.
+
+**The real story:**
+
+The forwards were efficient, effective defenders who dominated the paint on both ends. They shot **51.8% collectively**, grabbed **42.5% of team rebounds**, and provided **91 of the team's 144 blocks**. 
+
+If anything, the data suggests the forwards were **underused offensively**. The team had three players shooting above 50% who combined for under 20 PPG, while relying heavily on guards shooting below 40%. The forwards didn't underperform — the offensive system failed to capitalize on their efficiency.

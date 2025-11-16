@@ -1,0 +1,36 @@
+The team had a **successful season** by the numbers, with their performance highlighted by a strong scoring advantage and clear dominance in defensive and rebounding metrics.
+
+---
+
+## 🏀 Overall Success
+
+The most important indicator of a successful season is the **positive scoring margin**.
+
+* **Scoring Margin: +8.3**
+    * The team consistently outscored its opponents by an average of **8.3 points per game** (74.0 PPG vs. 65.7 Opponent PPG). This consistent edge is the fundamental measure of winning performance.
+
+---
+
+## 🛡️ Defensive Dominance and Ball Pressure
+
+The team excelled on the defensive end, forcing turnovers and limiting opponents' shooting and scoring opportunities.
+
+* **Turnover Margin: +1.9**
+    * The team effectively pressured the opponent, forcing an average of **16.6 turnovers per game** while committing only 14.7. This positive margin translates directly into extra offensive possessions.
+* **Steals and Blocks Advantage:**
+    * The team averaged significantly more **steals (9.3 vs. 7.6)** and **blocks (4.5 vs. 2.9)** per game than their opponents, demonstrating active hands and strong rim protection.
+* **Opponent Points Per Game: 65.7**
+    * Holding opponents to such a low scoring average is a sign of a stifling defense.
+* **Opponent Three-Point Percentage (3PT%): 29.3%**
+    * The team successfully defended the three-point line, holding opponents to a poor **29.3%** shooting percentage from deep.
+
+---
+
+## 🗄️ Physical Superiority
+
+The team used its size and physicality to gain an advantage in key possession metrics.
+
+* **Rebound Margin: +4.5**
+    * The team dominated the glass, pulling down **41.3 rebounds per game** compared to their opponents' 36.8, resulting in a strong **+4.5 rebound margin**. This creates second-chance points and limits opponents to single-shot possessions.
+* **Free Throw Attempts:**
+    * The team attempted and made more free throws (**398-545** attempts) than their opponents (**336-457** attempts), suggesting they were more successful at attacking the basket and drawing fouls.

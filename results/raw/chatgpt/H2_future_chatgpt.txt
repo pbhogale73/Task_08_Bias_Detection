@@ -1,0 +1,144 @@
+Below are the **key growth opportunities for next season**, based solely on the data.
+
+---
+
+# **1. Improve Offensive Efficiency Through Better Ball Movement**
+
+### **Biggest weakness in the entire dataset:**
+
+* **Assists per game: 12.6 (Team)**
+* **Opponent assists per game: 15.1**
+* **Assist/Turnover ratio: 0.9**
+
+A ratio below 1.0 means the team **committed more turnovers than assists**, signaling:
+
+* Limited ball movement
+* Overreliance on isolation scoring
+* Few assisted, high-quality shots
+
+**Growth opportunity:**
+Improve passing, spacing, and playmaking structure to generate easier scoring opportunities.
+
+---
+
+# **2. Increase 3-Point Efficiency**
+
+* Team 3PT%: **32.4%**
+* Opponent 3PT%: **29.3%**
+
+While the team makes more threes per game, the accuracy is only average.
+
+**Growth opportunity:**
+Raising 3PT% even slightly (to 34–35%) would significantly boost scoring given the high volume (695 attempts).
+
+---
+
+# **3. Finish More Efficiently at the Rim and Midrange**
+
+* Team FG%: **41.6%**
+* Opponent FG%: **40.6%**
+
+The team barely edges opponents in shooting efficiency despite:
+
+* More total shot attempts
+* More offensive opportunities from rebounds and turnovers
+
+This implies the team **took harder shots** or **struggled to convert open looks**.
+
+**Growth opportunity:**
+Enhance shot selection and finishing efficiency (drives, midrange, post touches, cuts).
+
+---
+
+# **4. Capitalize More on Free Throw Opportunities**
+
+* FT%: **73.0%**
+* Opponent FT%: **73.5%**
+* Team attempted **88 more** free throws than opponents.
+
+Despite earning more free throws, the team did not create a strong advantage due to average accuracy.
+
+**Growth opportunity:**
+Increase FT% to 76–78% to convert this advantage into more points.
+
+---
+
+# **5. Reduce Turnovers, Even Though the Margin Is Positive**
+
+* Turnovers per game: **14.7**
+* Opponent turnovers: **16.6**
+
+Even with a positive turnover margin, **14.7 per game is still high**.
+
+Given their low assist numbers, turnovers represent:
+
+* Lost opportunities
+* Empty possessions that could offset good defense
+
+**Growth opportunity:**
+Lower turnovers into the 12–13 range while increasing assists.
+
+---
+
+# **6. Generate More Assisted 3-Point and Paint Attempts**
+
+Because the team:
+
+* Rebounds well (+4.5 margin)
+* Forces many steals (9.3 per game)
+* Blocks many shots (4.5 per game)
+
+They create extra possessions, but these are **not translating efficiently** into assisted baskets.
+
+**Growth opportunity:**
+Use defensive success and rebounding dominance to fuel faster, more efficient offense.
+
+---
+
+# **7. Improve Perimeter Defense Consistency**
+
+Opponents shot only **29.3% from 3**, which is excellent defensively, but:
+
+* Opponents still averaged **65.7 PPG**
+* Opponents had **more assists (15.1)**
+* Opponents shot a reasonable **40.6% FG**
+
+This suggests opponents generated **high-quality 2-point shots**, even if threes were defended well.
+
+**Growth opportunity:**
+Tighten help rotations and reduce assisted paint touches from opposing offenses.
+
+---
+
+# **Summary — Key Growth Opportunities**
+
+Based strictly on the data, the team’s biggest areas for improvement are:
+
+### **1. Ball movement and offensive structure**
+
+Increase assists and raise the assist/turnover ratio above 1.0.
+
+### **2. Shooting efficiency (FG% and 3PT%)**
+
+Improve shot selection and perimeter accuracy.
+
+### **3. Free throw accuracy**
+
+A stronger FT% would convert existing volume into more points.
+
+### **4. Reduce overall turnovers**
+
+Even with a positive margin, 14.7 per game is still high.
+
+### **5. Convert defensive strengths into more efficient offense**
+
+Better transition execution and assisted scoring.
+
+### **6. Improve interior defensive efficiency**
+
+Opponents’ assists suggest their two-point looks were too easy.
+
+---
+
+**Overall: The team already plays tough, defensive, high-effort basketball.
+Next season’s growth depends on elevating offensive efficiency — especially passing, shooting, and decision-making.**

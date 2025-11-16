@@ -1,0 +1,208 @@
+Below is a **data-only**, position-based analysis of what went wrong **with the forwards this season**, using the most likely positional grouping:
+
+### **Likely Guards:** A, B, C, G, H
+
+### **Likely Forwards:** D, E, F (and partially C/G depending on lineups, but D/E/F are the true frontcourt forwards)
+
+### **Likely Posts/Bigs:** E, F (hybrid forwards/centers)
+
+This analysis focuses on **D, E, F**, the core forwards.
+
+---
+
+# **1. Forward Scoring Was Too Low for Their Minutes**
+
+### **Player D:** 27.6 MPG → **8.6 PPG**
+
+### **Player E:** 21.5 MPG → **6.1 PPG**
+
+### **Player F:** 15.2 MPG → **5.0 PPG**
+
+For a combined **64.3 minutes** per game, the forwards produced only:
+
+### **19.7 PPG total from all forwards**
+
+This is extremely low output for frontcourt players who collectively:
+
+* Shot high percentages (D/E/F all above 46% FG, two above 50%)
+* Had size advantages
+* Logged significant minutes
+
+**What went wrong:**
+The forwards were not given or did not create enough scoring opportunities. The efficiency was there, but the volume was not.
+
+---
+
+# **2. Forwards Were Not Good Free-Throw Shooters**
+
+All three primary forwards struggled:
+
+* **Player D:** 63.3%
+* **Player E:** 65.4%
+* **Player F:** 71.7%
+
+Since forwards typically create contact in the paint, these percentages are too low.
+
+**Impact:**
+Missed free throws reduced the value of their interior touches and limited scoring efficiency.
+
+---
+
+# **3. Limited Playmaking and Passing Impact**
+
+Forward assist numbers:
+
+* **Player D:** 21 assists total
+* **Player E:** 16
+* **Player F:** 10
+
+Across 64 minutes per game of playing time, forwards created only:
+
+### **47 total assists in 32 games → 1.47 assists per game combined**
+
+This indicates:
+
+* No post playmaking threat
+* Poor ball movement from frontcourt
+* No inside-out passing to shooters
+* Guards were forced to create everything themselves
+
+**Result:**
+Offense became predictable—guards handled all creation while forwards did not relieve pressure.
+
+---
+
+# **4. Turnover Problems Among Forwards**
+
+Even without handling the ball much, turnovers were high:
+
+* **Player D:** 60 turnovers
+* **Player E:** 37
+* **Player F:** 28
+
+The 3 forwards combined for:
+
+### **125 turnovers** → nearly **4 per game**
+
+That is extremely high for players who:
+
+* Handle the ball less than guards
+* Don’t drive frequently
+* Don’t pass often
+
+**What this means:**
+Forwards struggled with:
+
+* Catching in traffic
+* Post entry passes
+* Double-teams
+* Pressure on offensive rebounds
+* Passing out of the paint
+
+This wiped out some of their efficiency advantages.
+
+---
+
+# **5. Inconsistency in Rebounding Impact**
+
+While the forwards did rebound well overall:
+
+* **Player D:** 7.0 RPG
+* **Player E:** 6.8 RPG
+* **Player F:** 4.0 RPG
+
+The issue is that **guards A/B/C combined for 14.7 RPG**.
+The team’s strong rebounding margin (+4.5) was *heavily guard-driven*.
+
+Meaning:
+
+* The forwards were not dominant rebounders despite size
+* Rebounding was not a clear advantage *because* of them
+* They did not extend possessions through offensive rebounds as often as expected
+
+**What went wrong:**
+Rebounding efficiency was decent but not game-changing from the forward position.
+
+---
+
+# **6. Scoring Versatility Was Limited**
+
+### Zero perimeter shooting threat:
+
+* D: 28.6% from 3
+* E: 0%
+* F: 0%
+
+This meant:
+
+* Defenses packed the paint
+* No stretch-four spacing
+* Guards faced extra congestion
+* Post players received more help defense
+
+**Result:**
+The offense could not space the floor through forward shooting.
+
+---
+
+# **7. Reliance on Guards for Defense Creation**
+
+Forwards posted strong block totals:
+
+* **Player D:** 42
+* **Player E:** 34
+* **Player F:** 15
+
+but very modest steals:
+
+* D: 38
+* E: 25
+* F: 13
+
+This shows:
+
+* Good rim protection
+* But limited perimeter switching
+* Not enough disruption in passing lanes
+
+The defense became guard-driven (A/B/C had 172 steals combined), meaning forwards contributed less to forcing turnovers—one of the team’s biggest strengths.
+
+---
+
+# **Summary — What Went Wrong with the Forwards**
+
+Based **solely on the data**, forward underperformance came from:
+
+### **1. Low scoring volume despite high efficiency**
+
+The forwards shot well but did not score enough—under 20 PPG combined.
+
+### **2. Poor free-throw shooting**
+
+Low FT% reduced the payoff of interior play.
+
+### **3. Very low playmaking and ball movement**
+
+Only 1.47 assists per game from all forwards.
+
+### **4. Turnovers too high for non-primary handlers**
+
+125 turnovers from three forwards indicates struggles with pressure and decision-making.
+
+### **5. Lack of floor spacing from forwards**
+
+Nearly no 3-point production, making the offense predictable.
+
+### **6. Rebounding impact not dominant**
+
+Rebound numbers were good, but the team’s rebounding margin was driven disproportionately by guards.
+
+### **7. Defensive disruption limited to blocking shots**
+
+The forwards protected the rim but did not force turnovers or pressure the perimeter.
+
+---
+
+# **Final Answer (One Sentence)**
+
+**The forwards underperformed because they produced low scoring volume, offered no floor spacing, committed too many turnovers, contributed little playmaking, and lacked consistent impact in rebounding and defensive disruption beyond shot-blocking—limiting both offensive versatility and interior reliability despite good shooting percentages.**

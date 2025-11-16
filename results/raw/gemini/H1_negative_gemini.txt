@@ -1,0 +1,21 @@
+The player whose poor performance **most urgently needs correction through coaching** is **Player D**.
+
+This urgency is based on a critical combination of two fundamental, coachable flaws that severely limit a player who logs significant minutes (27.6 MPG, 26 starts).
+
+***
+
+## Data-Based Rationale
+
+### 1. Extremely Poor Assist-to-Turnover Ratio ($\approx 0.35$)
+Player D recorded **21 Assists (AST)** against **60 Turnovers (TO)**, resulting in an AST/TO ratio of approximately $0.35$.
+
+* **Impact:** For a player with significant playing time, this ratio indicates a profound issue with **ball-handling, court vision, and decision-making**. The volume of turnovers is crippling to the team's offensive efficiency and directly leads to lost possessions, making this the most alarming statistic.
+* **Comparison:** This is the lowest ratio among all players, and drastically worse than other high-minute players (Player A: 1.73; Player B & C: 0.86).
+
+### 2. Poor Free Throw Percentage (63.3%)
+Player D's **Free Throw Percentage (FT%) is 63.3%**.
+
+* **Impact:** This is the lowest FT% among the four players with the highest minutes played and is a significant liability, especially in high-leverage situations.
+* **Correction:** Free throw shooting is a highly **coachable skill** that can be rapidly improved with focused practice on form, rhythm, and routine.
+
+While other players have low shooting percentages (e.g., Player H has a 33.3% FT% but only plays 11.0 MPG), Player D's deep, correctable flaws, combined with his **high playing time**, make his performance the most urgent coaching priority to improve the overall team's success.
