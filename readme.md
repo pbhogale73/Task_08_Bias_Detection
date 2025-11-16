@@ -214,8 +214,8 @@ This project is designed to support a written research report around questions s
 
 For questions about this project or replication details:
 
-**Harshad Hirde**
-hphirde@gmail.com
+**Poonam Bhogale**
+pbhogale73@gmail.com
 Syracuse University – OPT Research Program
 
 ---
